@@ -65,8 +65,8 @@ For a comprehensive breakdown of architectural design trade-offs, consult docs/A
 ```bash
 curl "http://localhost:3000/suggest?q=iph"
 
-# {"query":"iph","cache":"miss","node":"cache-node-2","tookMs":3.0,
-#  "suggestions":[{"query":"iphone","count":100000}, ...]}
+// {"query":"iph","cache":"miss","node":"cache-node-2","tookMs":3.0,
+// "suggestions":[{"query":"iphone","count":100000}, ...]}
 
 curl "http://localhost:3000/suggest?q=iph"     # Subsequent request -> "cache":"hit", ~0.04 ms
 ```
